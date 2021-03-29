@@ -1,11 +1,11 @@
-FR:
+# FR:
 * The car shall move in the direction it is prompted to
 
 * The car shall stop immediately when told to
 
 * We shall be able to control the speed of the car
 
-NFR:
+# NFR:
 * The car shall stop at least 5 centimeters from upcoming obstacles.
 
 * The car shall send notification to the user when approaching an obstacle.
