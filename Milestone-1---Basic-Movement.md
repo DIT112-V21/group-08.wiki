@@ -5,6 +5,8 @@
 
 * We shall be able to control the speed of the car
 
+* The car shall be able to perform basic obstacle detection and avoidance
+
 # NFR:
 * The car shall stop at least 5 centimeters from upcoming obstacles.
 
