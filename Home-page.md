@@ -1,7 +1,7 @@
 # Welcome to the Group-08-PathFinder wiki!
 
 
-**## Milestones:**
+## **Milestones:**
 
 https://github.com/DIT112-V21/group-08/wiki/Milestone-1---Basic-Movement
 
