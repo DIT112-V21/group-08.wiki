@@ -7,8 +7,16 @@ Milestone: 1#
 
 * Axel, Ahmed, Adam, Erik, Hampus, Niklas  -> worked on vary speed for the smart car by Arduino( 2 hours )
 
-* Axel, Ahmed, Adam, Alex worked individually to get MQTT working with Python & Arduino 
+* Axel, Ahmed, Adam, Alex worked individually to get MQTT working with Python & Arduino ( 3 hours )
 
 Milestone: 2#
 
-* Stand up meeting everyone joined to check the work done so far , also planning the user stories for this sprint ( 2 hours)
+* Stand up meeting everyone joined to check the work done so far, also planning the user stories for this sprint ( 2 hours)
+
+* Adam ->  worked on the Mapping feature, using SWIFT to make a kind of fake map but follows with same environment ( 4 hours )
+
+* Axel, Alex, Ahmed, Adam, Erik, Hampus, Niklas  -> worked individually to research about MQTT( 2-3 hours )
+
+* Axel and Ahmed worked to get Speech Recognition working with Python, then connected it with MQTT to send commands to the car (SMCE) ( 3 hours )
+
+* Stand up meeting everyone joined to check the work done so far in milestone 2 and keep everyone up to date ( 1 hour)
