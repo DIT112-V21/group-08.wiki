@@ -20,3 +20,7 @@ Milestone: 2#
 * Axel and Ahmed worked to get Speech Recognition working with Python, then connected it with MQTT to send commands to the car (SMCE) ( 3 hours )
 
 * Stand up meeting everyone joined to check the work done so far in milestone 2 and keep everyone up to date ( 1 hour)
+
+* Adam, Alex, Niklas working on Mapping user story
+
+* Axel, Ahmed, Erik working on Basic GUI features & refining the interface
