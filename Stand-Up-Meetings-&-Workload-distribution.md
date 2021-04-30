@@ -21,9 +21,9 @@
 
 * Stand up meeting **Everyone** joined to check the work done so far in milestone 2 and keep everyone up to date ( 1 hour )
 
-* Adam, Alex, Niklas, Hampus working on Mapping user story ( 6 hours )
+* Adam, Alex, Niklas, Hampus working on Mapping user story ( 20 hours )
 
-* Axel, Ahmed, Erik working on Basic GUI features & refining the interface ( 6 hours )
+* Axel, Ahmed, Erik working on Basic GUI features & refining the interface ( 10 hours )
 
 # Milestone: 3
 
