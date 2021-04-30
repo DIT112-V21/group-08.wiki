@@ -23,7 +23,7 @@
 
 * Adam, Alex, Niklas, Hampus working on Mapping user story ( 20 hours )
 
-* Axel, Ahmed, Erik working on Basic GUI features & refining the interface ( 10 hours )
+* Axel, Ahmed, Erik working on Basic GUI features & refining the interface ( 12 hours )
 
 # Milestone: 3
 
