@@ -1,4 +1,4 @@
-Milestone: 1# 
+# Milestone: 1
 * Axel, Adam, Alex ->  worked on the basic obstacle avoidance and advanced obstacle avoidance ( 3 hours )
 
 * Ahmed, Erik, Hampus, Niklas -> worked on the basic car movement & GUI basic set-up ( 5 hours )
@@ -9,7 +9,7 @@ Milestone: 1#
 
 * Axel, Ahmed, Adam, Alex worked individually to get MQTT working with Python & Arduino ( 3 hours )
 
-Milestone: 2#
+# Milestone: 2#
 
 * Stand up meeting everyone joined to check the work done so far, also planning the user stories for this sprint ( 2 hours)
 
@@ -25,6 +25,6 @@ Milestone: 2#
 
 * Axel, Ahmed, Erik working on Basic GUI features & refining the interface
 
-Milestone: 3#
+# Milestone: 3
 
 * Stand up meeting everyone joined to check the work done so far, also planning the user stories for this sprint ( 2 hours)
