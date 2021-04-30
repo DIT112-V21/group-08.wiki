@@ -9,7 +9,7 @@
 
 * Axel, Ahmed, Adam, Alex worked individually to get MQTT working with Python & Arduino ( 3 hours )
 
-# Milestone: 2#
+# Milestone: 2
 
 * Stand up meeting everyone joined to check the work done so far, also planning the user stories for this sprint ( 2 hours)
 
@@ -21,9 +21,9 @@
 
 * Stand up meeting everyone joined to check the work done so far in milestone 2 and keep everyone up to date ( 1 hour)
 
-* Adam, Alex, Niklas, Hampus working on Mapping user story
+* Adam, Alex, Niklas, Hampus working on Mapping user story ( 6 hours )
 
-* Axel, Ahmed, Erik working on Basic GUI features & refining the interface
+* Axel, Ahmed, Erik working on Basic GUI features & refining the interface ( 6 hours)
 
 # Milestone: 3
 
