@@ -3,7 +3,7 @@
 
 * Ahmed, Erik, Hampus, Niklas -> worked on the basic car movement & GUI basic set-up ( 5 hours )
 
-* Stand up meeting everyone joined to check the work done so far, and if there is any problems or modification to be made ( 1 hour )
+* Stand up meeting **Everyone** joined to check the work done so far, and if there is any problems or modification to be made ( 1 hour )
 
 * Axel, Ahmed, Adam, Erik, Hampus, Niklas  -> worked on vary speed for the smart car by Arduino( 2 hours )
 
@@ -11,7 +11,7 @@
 
 # Milestone: 2
 
-* Stand up meeting everyone joined to check the work done so far, also planning the user stories for this sprint ( 2 hours)
+* Stand up meeting **Everyone** joined to check the work done so far, also planning the user stories for this sprint ( 2 hours)
 
 * Adam ->  worked on the Mapping feature, using SWIFT to make a kind of fake map but follows with same environment ( 4 hours )
 
@@ -19,12 +19,12 @@
 
 * Axel and Ahmed worked to get Speech Recognition working with Python, then connected it with MQTT to send commands to the car (SMCE) ( 3 hours )
 
-* Stand up meeting everyone joined to check the work done so far in milestone 2 and keep everyone up to date ( 1 hour)
+* Stand up meeting **Everyone** joined to check the work done so far in milestone 2 and keep everyone up to date ( 1 hour )
 
 * Adam, Alex, Niklas, Hampus working on Mapping user story ( 6 hours )
 
-* Axel, Ahmed, Erik working on Basic GUI features & refining the interface ( 6 hours)
+* Axel, Ahmed, Erik working on Basic GUI features & refining the interface ( 6 hours )
 
 # Milestone: 3
 
-* Stand up meeting everyone joined to check the work done so far, also planning the user stories for this sprint ( 2 hours)
+* Stand up meeting **Everyone** joined to check the work done so far, also planning the user stories for this sprint ( 2 hours )
