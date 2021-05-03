@@ -1,9 +1,11 @@
+# Description of Milestone:
+The car will be able to be controlled with voice commands. This will be a feature of the Python app, working alongside manual controls.
 
 # FR:
-* The VC shall respond to certain commands(start, stop etc) 
+* The car shall respond to basic voice commands such as drive, brake, turn.
+* The car shall be able to interpret sentences and pick up keywords. 
 
 
 # NFR:
-* The voice control should be able to accurately interpret voice commands
-* The voice control should be able to execute the command after at least 5 seconds 
-* The app shall be able to recognize different languages other than English
+* The voice control shall be able to accurately interpret voice commands
+* The voice control shall be able to execute the command in at least 5 seconds or less 
