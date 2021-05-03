@@ -3,9 +3,9 @@
 
 ## **Milestones:**
 
-https://github.com/DIT112-V21/group-08/wiki/Milestone-1---Basic-Movement
+https://github.com/DIT112-V21/group-08/wiki/Milestone-1:-Basic-Movement-&-Basic-Obstacle-Avoidance
 
-https://github.com/DIT112-V21/group-08/wiki/Milestone-2:-Scanning-Mapping-Pathfinder----FR-&-NFR
+https://github.com/DIT112-V21/group-08/wiki/Milestone-2:-Mapping-&-Pathfinder-&-Advanced-Obstacle-Avoidance
 
 https://github.com/DIT112-V21/group-08/wiki/Milestone-3:-Controller-Interface
 
