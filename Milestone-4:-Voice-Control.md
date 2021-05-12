@@ -3,7 +3,7 @@ The car will be able to be controlled with voice commands. This will be a featur
 
 # FR:
 * The car shall respond to basic voice commands such as drive, brake, turn.
-* The car shall be able to interpret sentences and pick up keywords. 
+* The car shall be able to interpret sentences, pick up keywords along with some synonyms used in driving commands. 
 
 
 # NFR:
