@@ -28,3 +28,14 @@
 # Milestone: 3
 
 * Stand up meeting **Everyone** joined to check the work done so far, also planning the user stories for this sprint ( 2 hours )
+
+* Axel, Ahmed, Erik, Hampus, Niklas worked individually and as a group for Python GUI interface fixing voice recognition general design updates( 6 hours )
+
+* Axel, Ahmed, worked together to fix logging in GUI interface  ( 2 hours )
+
+* Adam, Alex, Erik working on Arduino & Swift user stories ( 10 hours )
+
+* Stand up meeting **Everyone** joined to check the work done so far, along with planning user stories for sprint#4 ( 2 hours )
+
+
+
