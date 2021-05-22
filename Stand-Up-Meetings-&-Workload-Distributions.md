@@ -9,7 +9,7 @@
 
 * Axel, Ahmed, Adam, Alex worked individually to get MQTT working with Python & Arduino ( 3 hours )
 
-* Stand up meeting **Everyone** joined to check the work done so far, along with planning user stories for sprint#2( 1 hours )
+* Stand up meeting **Everyone** joined to check the work done so far, along with planning user stories for sprint#2( 1 hour)
 
 # Milestone: 2
 
@@ -43,5 +43,13 @@
 
 # Milestone: 4
 
+* Stand up meeting **Everyone** joined to check the work done so far( 2 hours )
 
+* Axel, Ahmed, and Niklas working on improving DialogFlow usages for better Voice Recognition outcome  ( 4 hours )
 
+* Axel, Ahmed, Hampus, and Niklas Refining the Python GUI Design ( 3 hours )
+
+* Adam, Alex, Erik enhancing the Arduino Accuracy and Reliability (5 hours )
+
+### Note: The given timestamps are rounded-up average calculations of the amount of effort given in certain user stories.
+### Note: When 1 or more teammates are assigned to the same issues(user stories), that means there was a group coding most of the time besides individual researches.
