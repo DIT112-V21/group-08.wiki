@@ -5,7 +5,12 @@ The car will be able to be controlled with voice commands. This will be a featur
 * The car shall respond to basic voice commands such as drive, brake, turn.
 * The car shall be able to interpret sentences, pick up keywords along with some synonyms used in driving commands. 
 
+* The car shall be able rotate optimally when receiving such commands.
+* The car shall sequentially follow the commands receiving.
+* The car shall accurately rotate withing 1-2 degrees of error.
+
 
 # NFR:
 * The voice control shall be able to accurately interpret voice commands
-* The voice control shall be able to execute the command in at least 5 seconds or less 
+* The voice control shall be able to execute the command in at least 5 seconds or less
+
