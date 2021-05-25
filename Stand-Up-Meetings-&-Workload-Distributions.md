@@ -47,9 +47,11 @@
 
 * Axel, Ahmed, and Niklas working on improving DialogFlow usages for better Voice Recognition outcome  ( 4 hours )
 
-* Axel, Ahmed, Hampus, and Niklas Refining the Python GUI Design ( 3 hours )
+* Axel, Ahmed, Hampus, and Niklas Refining the Python GUI Design ( 4 hours )
 
 * Adam, Alex, Erik enhancing the Arduino Accuracy and Reliability (5 hours )
+
+* Stand up a meeting **Everyone** working on the documentation of our project & Final Group Report( 3 hours )
 
 ### Note: The given timestamps are rounded-up average calculations of the amount of effort given in certain user stories.
 ### Note: When 1 or more teammates are assigned to the same issues(user stories), that means there was a group coding most of the time besides individual researches.
