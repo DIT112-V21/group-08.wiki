@@ -1,5 +1,6 @@
 # Description of Milestone:
 The car will be able to be controlled with voice commands. This will be a feature of the Python app, working alongside manual controls.
+In addition some refinements will be made to arduino sketches responsible for interpreting commands coming from the swift app. Enhancements such as more accurate rotations will be made.
 
 # FR:
 * The car shall respond to basic voice commands such as drive, brake, turn.
