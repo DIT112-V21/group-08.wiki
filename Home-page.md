@@ -14,4 +14,4 @@ https://github.com/DIT112-V21/group-08/wiki/Milestone-4:-Voice-Control---FR-&-NF
 
 ## Meetings : 
 
-https://github.com/DIT112-V21/group-08/wiki/Stand-Up-Meetings-&-Workload-distribution
+https://github.com/DIT112-V21/group-08/wiki/Stand-Up-Meetings-&-Workload-Distributions
