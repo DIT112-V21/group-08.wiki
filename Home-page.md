@@ -9,7 +9,7 @@ https://github.com/DIT112-V21/group-08/wiki/Milestone-2:-Mapping-&-Pathfinder-&-
 
 https://github.com/DIT112-V21/group-08/wiki/Milestone-3:-Controller-Interface
 
-https://github.com/DIT112-V21/group-08/wiki/Milestone-4:-Voice-Control---FR-&-NFR
+https://github.com/DIT112-V21/group-08/wiki/Milestone-4:-Voice-Control-&-Arduino-Refinement
 
 
 ## Meetings : 
